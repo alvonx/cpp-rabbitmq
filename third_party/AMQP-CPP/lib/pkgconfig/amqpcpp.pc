@@ -1,0 +1,10 @@
+prefix=/Users/deepaksingh5/Documents/me/projects/cpp_rabbit/third_party/AMQP-CPP
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: amqpcpp
+Description: AMQP-CPP is a C++ library for communicating with a RabbitMQ message broker
+Version: 4.3.27
+
+Libs: -L${libdir} -lamqpcpp
+Cflags: -I${includedir}
